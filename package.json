@@ -12,11 +12,6 @@
   "bugs": {
     "url": "https://www.github.com/siemens/ix/issues"
   },
-  "packageManager": "pnpm@10.17.0",
-  "engines": {
-    "pnpm": ">=10.x.x",
-    "node": "^24.22.2"
-  },
   "type": "module",
   "main": "dist/index.cjs.js",
   "module": "dist/index.js",
