@@ -1,5 +1,11 @@
 # @siemens/ix-icons
 
+## 4.0.1
+
+### Patch Changes
+
+- [#144](https://github.com/siemens/ix-icons/pull/144) [`5b31613`](https://github.com/siemens/ix-icons/commit/5b31613b522745416a446874b6135847294a0dbd) Thanks [@danielleroux](https://github.com/danielleroux)! - Remove `packageManager` and `engines` fields so consumers are no longer required to use Node.js 24
+
 ## 4.0.0
 
 ### Major Changes
